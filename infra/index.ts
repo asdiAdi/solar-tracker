@@ -27,6 +27,7 @@ const frontend = new StaticSiteStack(
     secondLevelDomain: "carladi.com",
     subDomain: stage === "prod" ? "solar" : `solar-${stage}`,
     spaFallback: true,
+    externalDns: true,
   },
 );
 
